@@ -16,8 +16,8 @@ Requires:   zenity
 Recommends: epel-release
 
 %description
-Package kz contains scripts for installing and managing Red Hat and
-Red Hat-based systems such as Rocky Linux.
+Package kz contains scripts for installing and managing Fedora and
+Fedora-based systems such as Rocky Linux and AlmaLinux.
 
 For how to use this package see Checklist installation.
 

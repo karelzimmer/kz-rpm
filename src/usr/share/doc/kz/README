@@ -1,7 +1,8 @@
 What Is It ?
 ============
 Package kz, named after its creator, Karel Zimmer, contains scripts for
-installing and managing Red Hat and Red Hat-based systems such as Rocky Linux.
+installing and managing Fedora and Fedora-based systems such as Rocky Linux and
+AlmaLinux.
 
 Also installs (dependencies)
 ============================
